@@ -1,3 +1,4 @@
+"use client"
 import React from 'react';
 import { Sparkles, Zap, Palette, Globe } from 'lucide-react';
 

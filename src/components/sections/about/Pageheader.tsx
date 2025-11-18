@@ -1,3 +1,4 @@
+"use client"
 import React from 'react';
 import { ChevronRight, Sparkles, Users, Zap, Globe } from 'lucide-react';
 

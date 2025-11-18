@@ -1,3 +1,5 @@
+"use client"
+
 import React, { useState, useEffect } from 'react';
 import { ChevronRight, Sparkles, Zap, Globe, Palette, Code, Eye, Rocket } from 'lucide-react';
 

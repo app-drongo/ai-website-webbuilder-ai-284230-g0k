@@ -1,3 +1,5 @@
+"use client"
+
 import React from 'react';
 import { CheckCircle, Zap, Palette, Globe, Code, Sparkles, ArrowRight, Star } from 'lucide-react';
 
